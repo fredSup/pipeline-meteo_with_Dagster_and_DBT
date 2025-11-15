@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: mart_weather_comparaison_citys
+    description: >
+      Ce modèle compare les températures moyennes journalières entre deux citys pour chaque date.
+      Permet d’analyser les différences de température jour par jour.
+    columns:
+      - name: date_obs
+        description: Date de l'observation météo
+      - name: city_1
+        description: Première city comparée
+      - name: temperature_city_1
+        description: Température moyenne de la première city
+      - name: city_2
+        description: Deuxième city comparée
+      - name: temperature_city_2
+        description: Température moyenne de la deuxième city
+      - name: ecart_temperature
+        description: Écart entre les deux températures (city_1 - city_2)
+
+

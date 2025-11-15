@@ -1,0 +1,164 @@
+[0m00:01:42.684008 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B837E5C110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B837E5C210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B837E5C2D0>]}
+
+
+============================== 00:01:42.746559 | a36de9d1-7399-4d88-91bf-08662fd3c060 ==============================
+[0m00:01:42.746559 [info ] [MainThread]: Running with dbt=1.9.3
+[0m00:01:42.746559 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\HP\\.dbt', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt init dbt_snowflake_project', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:01:43.028176 [warn ] [MainThread]: [ConfigFolderDirectory]: Unable to parse logging event dictionary. Failed to parse dir field: expected string or bytes-like object, got 'WindowsPath'.. Dictionary: {'dir': WindowsPath('C:/Users/HP/.dbt')}
+[0m00:01:43.028176 [info ] [MainThread]: Creating dbt configuration folder at 
+[0m00:01:43.028176 [debug] [MainThread]: Starter project path: D:\4DAP\venv\Lib\site-packages\dbt\include\starter_project
+[0m00:01:43.251690 [info ] [MainThread]: 
+Your new dbt project "dbt_snowflake_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m00:01:43.252201 [info ] [MainThread]: Setting up your profile.
+[0m00:02:37.812918 [error] [MainThread]: Encountered an error:
+
+[0m00:02:38.048360 [error] [MainThread]: Traceback (most recent call last):
+  File "D:\4DAP\venv\Lib\site-packages\dbt\cli\requires.py", line 153, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\dbt\cli\requires.py", line 103, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\dbt\cli\main.py", line 477, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "D:\4DAP\venv\Lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "D:\4DAP\venv\Lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "D:\4DAP\venv\Lib\site-packages\dbt\task\init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\dbt\task\init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\click\termui.py", line 164, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\click\termui.py", line 147, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m00:02:38.048360 [debug] [MainThread]: Command `dbt init` failed at 00:02:38.048360 after 55.52 seconds
+[0m00:02:38.048360 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B837E43110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B837DF1D10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B837E3BE90>]}
+[0m00:02:38.048360 [debug] [MainThread]: Flushing usage events
+[0m00:02:38.642684 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:05:41.965302 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190F0FAC710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190F0F323D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190F0F8A890>]}
+
+
+============================== 00:05:41.974815 | 8774818a-5bb8-4c75-9e95-995dc9b3d925 ==============================
+[0m00:05:41.974815 [info ] [MainThread]: Running with dbt=1.9.3
+[0m00:05:41.977817 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'debug': 'False', 'log_path': 'logs', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\HP\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'log_format': 'default', 'invocation_command': 'dbt init dbt_DB', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:05:41.993369 [debug] [MainThread]: Starter project path: D:\4DAP\venv\Lib\site-packages\dbt\include\starter_project
+[0m00:05:42.055194 [info ] [MainThread]: 
+Your new dbt project "dbt_DB" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m00:05:42.055194 [info ] [MainThread]: Setting up your profile.
+[0m00:07:20.760219 [error] [MainThread]: Encountered an error:
+
+[0m00:07:20.764113 [error] [MainThread]: Traceback (most recent call last):
+  File "D:\4DAP\venv\Lib\site-packages\dbt\cli\requires.py", line 153, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\dbt\cli\requires.py", line 103, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\dbt\cli\main.py", line 477, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "D:\4DAP\venv\Lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "D:\4DAP\venv\Lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "D:\4DAP\venv\Lib\site-packages\dbt\task\init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\dbt\task\init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\click\termui.py", line 164, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "D:\4DAP\venv\Lib\site-packages\click\termui.py", line 147, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m00:07:20.767118 [debug] [MainThread]: Command `dbt init` failed at 00:07:20.767118 after 98.92 seconds
+[0m00:07:20.768945 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190F0F39510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190F0FAF450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190F0FAC710>]}
+[0m00:07:20.770230 [debug] [MainThread]: Flushing usage events
+[0m00:07:21.195054 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:13:17.371987 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221B6050C10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221B9276AD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221B92223D0>]}
+
+
+============================== 01:13:17.418488 | d8564521-2bda-48a2-bb0f-31c876213645 ==============================
+[0m01:13:17.418488 [info ] [MainThread]: Running with dbt=1.9.3
+[0m01:13:17.430720 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\HP\\.dbt', 'version_check': 'True', 'warn_error': 'None', 'log_path': 'logs', 'debug': 'False', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt init dbt_4DAP', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m01:13:17.528262 [debug] [MainThread]: Starter project path: D:\4DAP\venv\Lib\site-packages\dbt\include\starter_project
+[0m01:13:17.573446 [info ] [MainThread]: 
+Your new dbt project "dbt_4DAP" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m01:13:17.574476 [info ] [MainThread]: Setting up your profile.
+[0m01:21:23.224236 [info ] [MainThread]: Profile dbt_4DAP written to C:\Users\HP\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m01:21:23.230323 [debug] [MainThread]: Command `dbt init` succeeded at 01:21:23.224236 after 486.02 seconds
+[0m01:21:23.230323 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221B8E4F090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221B9229410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221B855B7D0>]}
+[0m01:21:23.232417 [debug] [MainThread]: Flushing usage events
+[0m01:21:23.783077 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:41:06.020718 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F074332850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F07431CD50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F07431C2D0>]}
+
+
+============================== 02:41:06.109283 | 9e2e1efa-b0af-4b46-a3b7-bf5e122ddf27 ==============================
+[0m02:41:06.109283 [info ] [MainThread]: Running with dbt=1.9.4
+[0m02:41:06.125507 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\HP\\.dbt', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'log_format': 'default', 'invocation_command': 'dbt build', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m02:41:06.126786 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\4DAP\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m02:41:06.129688 [debug] [MainThread]: Command `dbt build` failed at 02:41:06.128568 after 0.69 seconds
+[0m02:41:06.132535 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F074333FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F074333890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F06D92B210>]}
+[0m02:41:06.133045 [debug] [MainThread]: Flushing usage events
+[0m02:41:06.731744 [debug] [MainThread]: An error was encountered while trying to flush usage events

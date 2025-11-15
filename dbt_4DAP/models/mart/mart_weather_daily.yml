@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: mart_weather_daily
+    description: "Température et humidité moyennes par jour et par ville"
+    columns:
+      - name: city
+        description: "Nom de la ville"
+        tests:
+          - not_null
+      - name: date_obs
+        description: "Date d'observation"
+        tests:
+          - not_null
+      - name: temperature_moyenne
+        description: "Température moyenne du jour"
+      - name: humidite_moyenne
+        description: "Humidité moyenne du jour"

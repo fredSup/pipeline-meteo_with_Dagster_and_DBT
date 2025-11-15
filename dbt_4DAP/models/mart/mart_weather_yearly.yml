@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: mart_weather_yearly
+    description: Moyenne annuelle de la température et de l'humidité par city.
+    columns:
+      - name: city
+        description: Nom de la city.
+      - name: annee
+        description: Année de l'observation.
+      - name: temperature_moyenne_annuelle
+        description: Température moyenne annuelle de la city.
+        tests:
+          - not_null
+      - name: humidite_moyenne_annuelle
+        description: Humidité moyenne annuelle de la city.
+        tests:
+          - not_null

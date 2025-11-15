@@ -1,0 +1,26 @@
+models:
+  - name: mart_heat_wave
+    description: |
+      Ce modèle identifie les jours où la température dépasse 30°C et les qualifie comme étant des "pics de chaleur".
+      Il permet ainsi de visualiser les journées à risque de températures excessives dans chaque ville.
+
+    columns:
+      - name: city
+        description: |
+          Le nom de la city pour laquelle les données de température sont collectées.
+
+      - name: date_obs
+        description: |
+          La date à laquelle la température a été enregistrée pour chaque city.
+
+      - name: temperature_moyenne
+        description: |
+          La température moyenne enregistrée pour la city le jour donné.
+
+      - name: heat_wave_status
+        description: |
+          Indique si la journée est un "pic de chaleur" (si la température est supérieure à 30°C) ou "normale" (sinon).
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Heat Wave', 'Normal']

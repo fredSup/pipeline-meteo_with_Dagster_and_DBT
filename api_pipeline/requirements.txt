@@ -1,0 +1,9 @@
+dagster
+dagster-webserver
+dagster-dbt
+dbt-core
+dbt-snowflake
+python-dotenv
+streamlit
+pandas
+snowflake-connector-python

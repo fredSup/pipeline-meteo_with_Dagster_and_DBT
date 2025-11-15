@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: mart_weather_monthly
+    description: >
+      Modèle agrégé montrant la température moyenne 
+      par mois et par ville, basé sur les données journalières du modèle mart_weather_daily.
+    columns:
+      - name: city
+        description: Nom de la ville pour laquelle les données météo sont agrégées.
+        tests:
+          - not_null
+
+      - name: mois
+        description: Mois de l'ob

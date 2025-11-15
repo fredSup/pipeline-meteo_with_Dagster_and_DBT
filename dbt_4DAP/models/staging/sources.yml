@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw                            # Alias pour dbt (tu choisis)
+    database: DB_4DAP                    # Nom réel de ta base Snowflake
+    schema: PUBLIC                       # Schéma où se trouve la table JSON
+    tables:
+      - name: STAGING_RAW_WEATHER                # Nom réel de ta table dans Snowflake

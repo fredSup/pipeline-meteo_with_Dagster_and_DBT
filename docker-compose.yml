@@ -1,0 +1,40 @@
+# version: '3.8'
+
+# services:
+#   dagster:
+#     build:
+#       context: ./api_pipeline
+#     ports:
+#       - "3000:3000"
+#     environment:
+#       - DAGSTER_HOME=/app/dagster_home
+#     volumes:
+#       - ./api_pipeline:/app
+#     command: dagster dev --host 0.0.0.0 --port 3000
+
+#   dagster-daemon:
+#     build:
+#       context: ./api_pipeline
+#     environment:
+#       - DAGSTER_HOME=/app/dagster_home
+#     volumes:
+#       - ./api_pipeline:/app
+#     depends_on:
+#       - dagster
+#     command: dagster-daemon run
+
+#   streamlit:
+#     build:
+#       context: ./visualizations
+#     ports:
+#       - "8501:8501"
+#     volumes:
+#       - ./visualizations:/app
+#     environment:
+#       - SNOWFLAKE_PASSWORD=""
+#       - SNOWFLAKE_ACCOUNT=""
+#       - SNOWFLAKE_WAREHOUSE=""
+#       - SNOWFLAKE_DATABASE=""
+#       - SNOWFLAKE_SCHEMA=""
+#       - SNOWFLAKE_ROLE=""
+      
